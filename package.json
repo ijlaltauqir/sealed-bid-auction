@@ -1,0 +1,26 @@
+{
+  "name": "sealed-bid-auction",
+  "version": "1.0.0",
+  "description": "An auction in Solidity where all bids stay hidden until the bidding is over",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "hardhat test",
+    "demo": "hardhat run scripts/demo.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ethers": "4.2.3",
+    "@nomicfoundation/hardhat-network-helpers": "3.0.12",
+    "@nomicfoundation/hardhat-node-test-runner": "3.1.3",
+    "ethers": "6.18.0",
+    "hardhat": "3.25.0",
+    "solc": "0.8.30"
+  },
+  "overrides": {
+    "tmp": "0.2.7"
+  }
+}

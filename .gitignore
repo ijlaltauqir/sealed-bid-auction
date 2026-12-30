@@ -1,0 +1,7 @@
+node_modules/
+# Made by Hardhat when it compiles
+artifacts/
+cache/
+# Never upload keys or passwords
+.env
+.env.*
